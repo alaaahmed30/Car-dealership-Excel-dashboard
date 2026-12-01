@@ -56,12 +56,13 @@ All visuals update together when a slicer is changed.
 
 ## How to Use
 
-1. Download `Car sales data.xlsx`.
+1. Download `Car sales dashboard.xlsx`.
 2. Open it in Microsoft Excel (Power Pivot requires a desktop version).
 3. Use the Year, Month, and Transmission slicers to filter the dashboard.
 
 ## Files
 
-- `Car sales data.xlsx`: the dashboard workbook
+- `Car sales dashboard.xlsx`: the dashboard workbook
 - `dashboard.png`: dashboard screenshot
 - `README.md`: this file
+- `Car sales data.xlsx`: the original data
